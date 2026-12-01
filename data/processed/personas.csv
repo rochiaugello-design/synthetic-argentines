@@ -1,0 +1,121 @@
+persona_id,region,place,income_group,income_text,age,gender,education,occupation,household_size
+P000,CABA,Caballito,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",58,varón,secundario completo,trabajador/a de la construcción,2
+P001,CABA,Caballito,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",26,varón,secundario completo,repartidor/a,1
+P002,CABA,Villa Lugano,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",23,varón,secundario completo,empleado/a de limpieza,1
+P003,CABA,Mataderos,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",30,varón,secundario incompleto,empleado/a de limpieza,2
+P004,CABA,Palermo,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",73,varón,secundario completo,jubilado/a,3
+P005,CABA,Flores,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",35,varón,secundario incompleto,empleado/a de comercio,1
+P006,CABA,Almagro,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",24,mujer,secundario completo,trabajador/a de la construcción,4
+P007,CABA,Recoleta,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",64,varón,secundario incompleto,empleado/a de comercio,3
+P008,CABA,Almagro,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",71,varón,secundario completo,jubilado/a,1
+P009,CABA,Villa Lugano,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",60,mujer,primario completo,trabajador/a informal,2
+P010,CABA,Mataderos,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",24,mujer,secundario incompleto,cajero/a de supermercado,4
+P011,CABA,Almagro,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",28,mujer,primario completo,cajero/a de supermercado,2
+P012,CABA,Caballito,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",61,varón,secundario completo,cajero/a de supermercado,2
+P013,CABA,Mataderos,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",47,mujer,secundario completo,cajero/a de supermercado,3
+P014,CABA,Almagro,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",61,varón,primario completo,trabajador/a informal,1
+P015,CABA,Mataderos,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",38,mujer,primario completo,operario/a de fábrica,5
+P016,CABA,Almagro,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",54,varón,secundario completo,repartidor/a,2
+P017,CABA,Recoleta,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",59,varón,secundario incompleto,operario/a de fábrica,2
+P018,CABA,Belgrano,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",53,mujer,secundario completo,repartidor/a,2
+P019,CABA,Recoleta,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",26,varón,primario completo,trabajador/a informal,1
+P020,CABA,Flores,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,58,mujer,posgrado,profesional independiente,2
+P021,CABA,Recoleta,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,56,mujer,posgrado,programador/a,5
+P022,CABA,Caballito,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,61,mujer,posgrado,empleado/a bancario/a,1
+P023,CABA,Flores,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,45,mujer,secundario completo,dueño/a de un comercio,5
+P024,CABA,Flores,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,34,varón,posgrado,empleado/a bancario/a,4
+P025,CABA,Villa Lugano,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,50,varón,universitario completo,programador/a,2
+P026,CABA,Palermo,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,67,mujer,universitario completo,jubilado/a,1
+P027,CABA,Belgrano,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,41,varón,secundario completo,gerente de una empresa,5
+P028,CABA,Caballito,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,23,mujer,secundario completo,programador/a,3
+P029,CABA,Flores,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,26,mujer,posgrado,gerente de una empresa,2
+P030,CABA,Mataderos,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,73,varón,posgrado,jubilado/a,4
+P031,CABA,Villa Lugano,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,62,mujer,universitario completo,dueño/a de un comercio,3
+P032,CABA,Recoleta,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,46,varón,secundario completo,gerente de una empresa,1
+P033,CABA,Villa Lugano,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,19,varón,secundario completo,profesional independiente,4
+P034,CABA,Villa Lugano,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,21,varón,secundario completo,programador/a,2
+P035,CABA,Villa Lugano,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,50,mujer,posgrado,ingeniero/a,2
+P036,CABA,Recoleta,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,26,varón,universitario completo,programador/a,3
+P037,CABA,Caballito,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,24,mujer,universitario completo,ingeniero/a,3
+P038,CABA,Palermo,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,73,varón,secundario completo,jubilado/a,3
+P039,CABA,Caballito,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,39,varón,secundario completo,gerente de una empresa,3
+P040,GBA,Merlo,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",26,varón,secundario incompleto,repartidor/a,2
+P041,GBA,Avellaneda,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",22,varón,primario completo,cajero/a de supermercado,5
+P042,GBA,La Matanza,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",71,varón,primario completo,jubilado/a,2
+P043,GBA,Avellaneda,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",49,varón,secundario incompleto,empleado/a de comercio,2
+P044,GBA,Merlo,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",18,mujer,secundario incompleto,trabajador/a de la construcción,3
+P045,GBA,Avellaneda,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",64,varón,primario completo,trabajador/a de la construcción,2
+P046,GBA,La Matanza,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",21,mujer,primario completo,empleado/a de comercio,3
+P047,GBA,Lomas de Zamora,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",50,varón,secundario completo,empleado/a de comercio,5
+P048,GBA,Quilmes,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",22,varón,secundario incompleto,empleado/a de comercio,5
+P049,GBA,Morón,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",54,varón,secundario completo,empleado/a de comercio,3
+P050,GBA,San Isidro,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",55,mujer,primario completo,cajero/a de supermercado,4
+P051,GBA,Tigre,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",33,mujer,primario completo,cajero/a de supermercado,3
+P052,GBA,San Isidro,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",47,varón,primario completo,repartidor/a,3
+P053,GBA,Quilmes,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",54,varón,secundario completo,operario/a de fábrica,3
+P054,GBA,San Isidro,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",26,varón,primario completo,trabajador/a de la construcción,2
+P055,GBA,Tigre,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",46,varón,secundario completo,trabajador/a informal,3
+P056,GBA,Quilmes,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",60,varón,secundario incompleto,empleado/a de comercio,5
+P057,GBA,Lomas de Zamora,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",65,mujer,secundario incompleto,empleado/a de limpieza,2
+P058,GBA,Morón,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",39,mujer,secundario completo,repartidor/a,2
+P059,GBA,La Matanza,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",72,varón,secundario completo,jubilado/a,3
+P060,GBA,La Matanza,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,35,varón,universitario completo,programador/a,1
+P061,GBA,Lomas de Zamora,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,34,mujer,posgrado,dueño/a de un comercio,3
+P062,GBA,Quilmes,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,18,varón,posgrado,gerente de una empresa,3
+P063,GBA,San Isidro,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,71,varón,universitario completo,jubilado/a,1
+P064,GBA,San Isidro,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,37,varón,universitario completo,gerente de una empresa,4
+P065,GBA,Quilmes,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,60,mujer,posgrado,programador/a,3
+P066,GBA,Lomas de Zamora,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,57,varón,secundario completo,programador/a,4
+P067,GBA,Merlo,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,74,varón,secundario completo,jubilado/a,4
+P068,GBA,Merlo,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,39,varón,universitario completo,gerente de una empresa,4
+P069,GBA,Merlo,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,24,varón,universitario completo,gerente de una empresa,2
+P070,GBA,San Isidro,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,47,mujer,secundario completo,gerente de una empresa,1
+P071,GBA,Merlo,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,30,mujer,universitario completo,programador/a,1
+P072,GBA,Tigre,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,67,mujer,posgrado,jubilado/a,3
+P073,GBA,San Isidro,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,61,varón,secundario completo,empleado/a bancario/a,2
+P074,GBA,La Matanza,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,34,varón,posgrado,ingeniero/a,2
+P075,GBA,San Isidro,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,68,mujer,posgrado,jubilado/a,5
+P076,GBA,Merlo,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,25,varón,universitario completo,profesional independiente,4
+P077,GBA,Morón,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,18,mujer,universitario completo,profesional independiente,5
+P078,GBA,San Isidro,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,39,varón,posgrado,empleado/a bancario/a,3
+P079,GBA,Merlo,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,60,mujer,universitario completo,dueño/a de un comercio,2
+P080,Interior,San Miguel de Tucumán,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",26,mujer,secundario completo,repartidor/a,4
+P081,Interior,Mendoza,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",75,mujer,secundario incompleto,jubilado/a,3
+P082,Interior,Mar del Plata,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",18,mujer,primario completo,repartidor/a,4
+P083,Interior,Salta,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",56,mujer,secundario incompleto,repartidor/a,4
+P084,Interior,Santa Fe,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",50,varón,secundario completo,empleado/a de comercio,2
+P085,Interior,Salta,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",60,varón,primario completo,cajero/a de supermercado,2
+P086,Interior,San Miguel de Tucumán,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",69,varón,primario completo,jubilado/a,1
+P087,Interior,Rosario,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",48,mujer,secundario incompleto,cajero/a de supermercado,3
+P088,Interior,Neuquén,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",63,mujer,secundario incompleto,operario/a de fábrica,1
+P089,Interior,Córdoba,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",62,varón,secundario incompleto,operario/a de fábrica,2
+P090,Interior,Santa Fe,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",62,varón,secundario completo,operario/a de fábrica,5
+P091,Interior,Santa Fe,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",25,varón,secundario incompleto,cajero/a de supermercado,3
+P092,Interior,Salta,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",53,mujer,secundario completo,trabajador/a informal,4
+P093,Interior,Neuquén,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",50,mujer,primario completo,cajero/a de supermercado,5
+P094,Interior,Mar del Plata,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",46,varón,secundario completo,trabajador/a de la construcción,4
+P095,Interior,Santa Fe,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",51,varón,secundario incompleto,repartidor/a,1
+P096,Interior,San Miguel de Tucumán,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",36,mujer,secundario incompleto,trabajador/a de la construcción,5
+P097,Interior,Mendoza,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",23,varón,primario completo,repartidor/a,4
+P098,Interior,San Miguel de Tucumán,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",63,varón,secundario incompleto,repartidor/a,2
+P099,Interior,Neuquén,low,"Con lo que entra en tu casa llegás justo a fin de mes, y algunos meses no llegás.",47,varón,primario completo,trabajador/a informal,3
+P100,Interior,Córdoba,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,75,mujer,universitario completo,jubilado/a,1
+P101,Interior,Mar del Plata,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,40,mujer,universitario completo,médico/a,4
+P102,Interior,San Miguel de Tucumán,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,52,mujer,secundario completo,empleado/a bancario/a,3
+P103,Interior,Neuquén,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,19,mujer,posgrado,dueño/a de un comercio,4
+P104,Interior,Mendoza,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,64,mujer,secundario completo,médico/a,3
+P105,Interior,Córdoba,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,43,varón,posgrado,ingeniero/a,1
+P106,Interior,Mendoza,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,47,varón,universitario completo,ingeniero/a,2
+P107,Interior,Salta,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,47,mujer,universitario completo,empleado/a bancario/a,4
+P108,Interior,Neuquén,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,71,mujer,secundario completo,jubilado/a,3
+P109,Interior,Córdoba,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,65,mujer,secundario completo,dueño/a de un comercio,1
+P110,Interior,Córdoba,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,59,varón,secundario completo,gerente de una empresa,4
+P111,Interior,Mendoza,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,57,varón,secundario completo,ingeniero/a,4
+P112,Interior,San Miguel de Tucumán,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,54,mujer,posgrado,empleado/a bancario/a,4
+P113,Interior,Rosario,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,28,varón,universitario completo,profesional independiente,3
+P114,Interior,Neuquén,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,37,mujer,posgrado,gerente de una empresa,1
+P115,Interior,San Miguel de Tucumán,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,62,varón,posgrado,programador/a,2
+P116,Interior,Rosario,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,61,varón,universitario completo,médico/a,3
+P117,Interior,Rosario,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,41,mujer,secundario completo,programador/a,3
+P118,Interior,Rosario,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,49,mujer,universitario completo,dueño/a de un comercio,5
+P119,Interior,Mendoza,high,En tu casa viven cómodos y pueden ahorrar algo todos los meses.,47,mujer,secundario completo,dueño/a de un comercio,3

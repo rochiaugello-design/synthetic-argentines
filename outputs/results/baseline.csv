@@ -1,0 +1,9 @@
+period,forecaster,months,mean_error,mean_abs_error,share_too_high
+Main window (Jan 2023 - Dec 2024),Households (mean),24,-41.5,103.0,0.54
+Main window (Jan 2023 - Dec 2024),Households (median),24,-59.4,82.7,0.5
+Main window (Jan 2023 - Dec 2024),Experts (REM median),24,-18.1,76.0,0.54
+Main window (Jan 2023 - Dec 2024),Naive: last 12 months,24,37.7,164.1,0.54
+"Holdout (2025, realized data so far)",Households (mean),10,5.9,5.9,1.0
+"Holdout (2025, realized data so far)",Households (median),10,-3.6,3.6,0.0
+"Holdout (2025, realized data so far)",Experts (REM median),10,-10.5,10.5,0.0
+"Holdout (2025, realized data so far)",Naive: last 12 months,10,36.0,36.0,1.0
