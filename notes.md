@@ -1,0 +1,1 @@
+6 seconds (in the second one) × 3,600 is roughly how long the full run in Step 6 will take (3 seconds ≈ 6 hours).

@@ -1,0 +1,25 @@
+survey_month,caba_mean,gba_mean,interior_mean,caba_median,gba_median,interior_median,low_income_mean,high_income_mean,income_source,note
+2023-01-01,75.8,67.8,70.6,80,70,75,67.8,73.0,derived from reported monthly changes,Report text says 'mes de diciembre' for these regional values; check the January 2023 PDF
+2023-02-01,73.3,70.2,69.1,80,80,70,66.9,73.2,derived from reported monthly changes,
+2023-03-01,77.1,72.9,76.2,80,80,80,72.0,79.1,derived from reported monthly changes,
+2023-04-01,86.6,80.0,82.3,100,80,90,78.7,85.4,derived from reported monthly changes,
+2023-05-01,108.2,92.0,96.2,100,100,100,91.1,100.0,derived from reported monthly changes,
+2023-06-01,97.7,93.3,93.9,100,100,100,93.0,94.7,derived from reported monthly changes,
+2023-07-01,89.3,88.5,90.1,100,100,100,85.7,92.1,derived from reported monthly changes,
+2023-08-01,89.6,91.9,90.7,100,100,100,79.5,98.2,derived from reported monthly changes,
+2023-09-01,101.2,99.8,98.5,100,100,100,96.4,100.4,derived from reported monthly changes,
+2023-10-01,125.9,108.3,117.6,100,100,100,108.9,119.3,derived from reported monthly changes,
+2023-11-01,115.4,100.3,108.9,100,100,100,112.5,104.7,reported,Income levels taken from the December 2023 report
+2023-12-01,233.4,217.8,228.4,,,,188.2,242.6,reported,
+2024-01-01,246.7,214.2,236.1,,,,210.8,240.5,reported,From 2024 income groups are proxied by education level
+2024-02-01,214.5,201.8,147.1,,,,151.9,180.5,reported,
+2024-03-01,148.2,140.7,111.2,,,,127.7,122.2,reported,
+2024-04-01,111.2,98.7,96.4,,,,86.9,104.7,reported,April report swaps CABA/GBA March comparison values; April values consistent with May report
+2024-05-01,102.5,93.4,77.9,,,,88.3,83.0,reported,
+2024-06-01,98.1,108.6,73.7,,,,82.3,89.4,reported,
+2024-07-01,81.4,76.2,82.3,,,,78.8,81.5,reported,July report not provided; values taken from the August report's comparison to July
+2024-08-01,69.1,78.6,71.7,,,,79.5,71.0,reported,Pasted text was labeled 'julio 2024' but it is the August 2024 report
+2024-09-01,62.0,63.5,65.6,,,,68.9,62.2,reported,
+2024-10-01,61.0,57.7,51.8,,,,52.6,55.6,reported,
+2024-11-01,53.8,55.4,46.8,,,,49.3,50.6,reported,
+2024-12-01,50.0,52.2,40.6,,,,47.0,43.8,reported,
