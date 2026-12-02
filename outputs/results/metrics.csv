@@ -1,0 +1,9 @@
+period,forecaster,months,mean_error,mean_abs_error,rank_corr,same_direction
+main 2023-24,Agents v1 (numbers),24,59.51,72.168,0.073,0.565
+main 2023-24,Agents v2b (no numbers),24,-95.334,95.334,-0.01,0.391
+main 2023-24,Experts (REM),24,23.338,34.712,0.909,0.696
+main 2023-24,Naive (last 12 months),24,79.176,91.869,-0.009,0.609
+holdout 2025,Agents v1 (numbers),12,25.715,26.628,0.881,0.636
+holdout 2025,Agents v2b (no numbers),12,-34.301,34.301,-0.098,0.545
+holdout 2025,Experts (REM),12,-15.492,15.492,0.707,0.636
+holdout 2025,Naive (last 12 months),12,25.033,26.256,0.881,0.636

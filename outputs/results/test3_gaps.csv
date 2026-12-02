@@ -1,0 +1,5 @@
+agents,gap,months,households_avg_gap,agents_avg_gap,same_sign_share
+v1,GBA - Interior,24,4.17,-8.16,0.46
+v1,Low - High income,24,-7.62,11.99,0.5
+v2b,GBA - Interior,24,4.17,-0.02,0.62
+v2b,Low - High income,24,-7.62,0.25,0.29

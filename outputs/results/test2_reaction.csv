@@ -1,0 +1,4 @@
+who,months,slope,ci_low,ci_high,r2
+Households,35,-1.817,-4.497,0.863,0.055
+Agents v1,35,1.455,-2.471,5.38,0.017
+Agents v2b,35,-0.007,-0.022,0.009,0.024

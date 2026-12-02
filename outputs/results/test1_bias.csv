@@ -1,0 +1,11 @@
+period,forecaster,months,mean_error_vs_reality,mean_abs_error_vs_reality,share_too_high
+main 2023-24,Households (mean),24,-41.46,102.97,0.54
+main 2023-24,Agents v1 (numbers),24,18.05,143.21,0.54
+main 2023-24,Agents v2b (no numbers),24,-136.79,136.79,0.0
+main 2023-24,Experts (REM),24,-18.12,75.96,0.54
+main 2023-24,Naive (last 12 months),24,37.72,164.07,0.54
+holdout 2025,Households (mean),10,5.94,5.94,1.0
+holdout 2025,Agents v1 (numbers),10,36.81,36.81,1.0
+holdout 2025,Agents v2b (no numbers),10,-29.56,29.56,0.0
+holdout 2025,Experts (REM),10,-10.46,10.46,0.0
+holdout 2025,Naive (last 12 months),10,36.04,36.04,1.0

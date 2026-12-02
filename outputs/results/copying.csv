@@ -1,0 +1,7 @@
+cond,period,copied_12m,copied_monthly,said_no_se,no_number,distinct_values
+masked,holdout 2025,0.806,0.067,0.025,0.025,6.333
+masked,main 2023-24,0.458,0.292,0.033,0.033,5.0
+v1,holdout 2025,0.454,0.001,0.009,0.009,7.083
+v1,main 2023-24,0.39,0.097,0.007,0.007,10.375
+v2b,holdout 2025,0.0,0.127,0.137,0.137,8.5
+v2b,main 2023-24,0.0,0.088,0.146,0.146,6.708

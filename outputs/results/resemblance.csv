@@ -1,0 +1,5 @@
+period,agents,MAE_vs_households,MAE_vs_experts,MAE_vs_naive_rule,closest_to
+main 2023-24,v1,72.17,81.21,21.38,naive_rule
+main 2023-24,v2b,95.33,118.67,174.51,households
+holdout 2025,v1,26.63,41.21,0.68,naive_rule
+holdout 2025,v2b,34.3,18.81,59.33,experts
